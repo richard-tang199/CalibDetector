@@ -93,6 +93,8 @@ sh runners/run_train_deep_detection.sh
 
 ### Foundation Model Baselines
 
+After downloading the models, update the corresponding checkpoint paths to match the local model directories before running the foundation model baselines.
+
 ```shell
 sh runners/run_all_pretrain.sh
 ```
