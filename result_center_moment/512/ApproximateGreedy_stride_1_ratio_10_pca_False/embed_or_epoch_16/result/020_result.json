@@ -1,0 +1,23 @@
+{
+    "point_wise": {
+        "f1_score": 0.8640973630826735,
+        "auc_prc": 0.9188600852023862,
+        "auc_roc": 0.9972786969842236,
+        "others": {
+            "precision": 0.7607142857142857,
+            "recall": 1.0,
+            "threshold": 52.68193767930561
+        }
+    },
+    "ucr": {
+        "ucr_01": 1,
+        "ucr_03": 1,
+        "ucr_05": 1
+    },
+    "seAD": null,
+    "range_based": null,
+    "vus": null,
+    "pate": null,
+    "train_duration": null,
+    "test_duration": null
+}

@@ -1,0 +1,28 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "meta_detection.py",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/meta_detection.py",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "justMyCode": false,
+            "subProcess": false
+        },
+        {
+            "name": "meta_detection.py --train",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/meta_detection.py",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "justMyCode": false,
+            "subProcess": false,
+            "args": [
+                "--train"
+            ]
+        }
+    ]
+}
